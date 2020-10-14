@@ -5,14 +5,14 @@
 ###    features of spring boot
 ###    spring-boot lib
 ###    spring-boot starters
-*      spring-boot starter parent
-*      Spring Boot without the parent POM
+      * spring-boot starter parent
+      *Spring Boot without the parent POM
 
-*      logging module:    spring-boot-starter-logging
-*      test    module:    spring-boot-starter-test
-*      web     module:    spring-boot-starter-web
-*      jpa     module:    spring-boot-starter-data-jpa
-*      jms     module:    spring-boot-starter-activemq
+      *logging module:    spring-boot-starter-logging
+      *test    module:    spring-boot-starter-test
+      *web     module:    spring-boot-starter-web
+      *jpa     module:    spring-boot-starter-data-jpa
+      *jms     module:    spring-boot-starter-activemq
 
 ## 2.Need of Spring boot auto configuration
 ###    1)Explicit wiring
@@ -21,17 +21,15 @@
 ###    4)Autodiscovery
 ###    5)Auto Configuration
 
-### ## examples on auto configuration
-*       logging module:    spring-boot-starter-logging
-*       test    module:    spring-boot-starter-test(pending)
-*       web     module:    spring-boot-starter-web
-*               Embedded Container
-*       jdbc    module:    spring-boot-starter-jdbc
-*              Embedded JDBC, DatatSources
-*       jpa     module:    spring-boot-starter-data-jpa
-*       jms     module:    spring-boot-starter-activemq(pending)
-### ## about application.properties and application.yml
-### ## about annotations:
+###examples on auto configuration
+*logging module:    spring-boot-starter-logging
+*test    module:    spring-boot-starter-test
+*web     module:    spring-boot-starter-web(Embedded Container)
+*jdbc    module:    spring-boot-starter-jdbc(Embedded JDBC, DatatSources)
+*jpa     module:    spring-boot-starter-data-jpa
+*jms     module:    spring-boot-starter-activemq(pending)
+### about application.properties and application.yml
+### about annotations:
 *      @SpringBootApplication
 *      @SpringBootConfiguration
 *      @ComponentScan

@@ -1,12 +1,12 @@
 # Spring Boot content
 ## 1.Spring Boot Introduction
-###    what is Spring boot?
-###    why Spring boot?
-###    features of spring boot
-###    spring-boot lib
-###    spring-boot starters
-      * spring-boot starter parent
-      *Spring Boot without the parent POM
+* what is Spring boot?
+* why Spring boot?
+* features of spring boot
+* spring-boot lib
+* Spring-boot starters
+* spring-boot starter parent
+* Spring Boot without the parent POM
 
       *logging module:    spring-boot-starter-logging
       *test    module:    spring-boot-starter-test
@@ -30,10 +30,10 @@
 *jms     module:    spring-boot-starter-activemq(pending)
 ### about application.properties and application.yml
 ### about annotations:
-*      @SpringBootApplication
-*      @SpringBootConfiguration
-*      @ComponentScan
-*      @EnableAutoConfiguration
+*@SpringBootApplication
+*@SpringBootConfiguration
+*@ComponentScan
+*@EnableAutoConfiguration
 
 ## 3.fat jar or executable jar / war files:
 *    spring-boot-loader
